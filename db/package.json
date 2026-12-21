@@ -1,0 +1,15 @@
+{
+  "name": "@commerce-hub/db",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "SQLite connection helpers, schema migrations and deterministic synthetic seed data.",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "migrate": "node src/cli.js migrate",
+    "seed": "node src/cli.js seed",
+    "reset": "node src/cli.js reset"
+  }
+}

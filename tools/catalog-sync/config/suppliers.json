@@ -1,0 +1,47 @@
+{
+  "staging_dir": "${CATALOG_STAGING_DIR}",
+  "suppliers": {
+    "northwind": {
+      "name": "Northwind Wholesale",
+      "manifest_url": "https://feeds.northwind.commerce-hub.test/catalogue/manifest.json",
+      "auth": {
+        "type": "bearer",
+        "token": "${SUPPLIER_NORTHWIND_TOKEN}"
+      },
+      "archive": "tar",
+      "pricing": {
+        "type": "percent",
+        "value": 18
+      }
+    },
+    "blueharbor": {
+      "name": "Blue Harbor Supply",
+      "manifest_url": "https://partners.blueharbor.commerce-hub.test/export/manifest.json",
+      "auth": {
+        "type": "basic",
+        "header": "Basic Y3MtaW1wb3J0ZXI6NXllaHg0NmU4UFlMUGlmQ2Rl"
+      },
+      "archive": "zip",
+      "pricing": {
+        "type": "formula"
+      }
+    },
+    "lumen": {
+      "name": "Lumen Home Goods",
+      "manifest_url": "https://lumen.commerce-hub.test/feeds/v2/manifest.json",
+      "auth": {
+        "type": "bearer",
+        "token": "${SUPPLIER_LUMEN_TOKEN}"
+      },
+      "archive": "tar",
+      "pricing": {
+        "type": "fixed",
+        "value": 250
+      }
+    }
+  },
+  "notify": {
+    "to": "catalogue-team@commerce-hub.test",
+    "from": "catalog-sync@commerce-hub.test"
+  }
+}

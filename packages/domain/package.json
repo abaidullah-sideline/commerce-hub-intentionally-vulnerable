@@ -1,0 +1,10 @@
+{
+  "name": "@commerce-hub/domain",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Pure domain model and business rules for CommerceHub (no I/O).",
+  "exports": {
+    ".": "./src/index.ts"
+  }
+}

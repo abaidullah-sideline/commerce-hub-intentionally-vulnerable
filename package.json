@@ -1,0 +1,45 @@
+{
+  "name": "commerce-hub",
+  "version": "0.1.0",
+  "private": true,
+  "description": "CommerceHub: synthetic e-commerce operations platform (storefront, admin, API, background jobs).",
+  "type": "module",
+  "engines": {
+    "node": ">=26.0.0"
+  },
+  "workspaces": [
+    "packages/domain",
+    "packages/contracts",
+    "db",
+    "apps/api",
+    "apps/web",
+    "jobs"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:api": "npm run dev --workspace @commerce-hub/api",
+    "dev:web": "npm run dev --workspace @commerce-hub/web",
+    "dev:jobs": "npm run start --workspace @commerce-hub/jobs",
+    "db:migrate": "npm run migrate --workspace @commerce-hub/db",
+    "db:seed": "npm run seed --workspace @commerce-hub/db",
+    "db:reset": "npm run reset --workspace @commerce-hub/db",
+    "build": "npm run build --workspace @commerce-hub/web",
+    "typecheck": "tsc -p tsconfig.json && tsc -p apps/web/tsconfig.json",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage",
+    "check:isolation": "node scripts/check-isolation.js",
+    "loc": "node scripts/count-loc.js",
+    "verify": "npm run typecheck && npm run lint && npm run test && npm run check:isolation && npm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "9.39.5",
+    "@types/node": "26.6.12",
+    "@vitest/coverage-v8": "5.1.2",
+    "eslint": "9.39.5",
+    "typescript": "6.0.3",
+    "typescript-eslint": "8.76.0",
+    "vitest": "5.1.2"
+  }
+}

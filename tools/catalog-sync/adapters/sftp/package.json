@@ -1,0 +1,11 @@
+{
+  "name": "@commerce-hub/catalog-sync-sftp",
+  "version": "0.3.0",
+  "private": true,
+  "type": "module",
+  "description": "Optional SFTP transport for catalog-sync suppliers that publish feeds over SFTP.",
+  "main": "index.js",
+  "dependencies": {
+    "ssh2-sftp-client": "^13.0.0"
+  }
+}

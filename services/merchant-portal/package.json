@@ -1,0 +1,26 @@
+{
+  "name": "@commerce-hub/merchant-portal",
+  "version": "0.9.0",
+  "private": true,
+  "description": "Marketplace seller portal: listings, payouts, settlement reports and storefront previews.",
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1 --port 3100",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1 --port 3100",
+    "lint:output": "node scripts/strip-color.mjs"
+  },
+  "dependencies": {
+    "lodash": "4.18.1",
+    "marked": "4.0.9",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "server-only": "0.0.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "ansi-regex": "5.0.0",
+    "typescript": "6.0.3"
+  }
+}

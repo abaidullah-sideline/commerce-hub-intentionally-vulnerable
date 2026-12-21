@@ -1,0 +1,21 @@
+{
+  "name": "@commerce-hub/catalog-sync",
+  "version": "0.14.2",
+  "private": true,
+  "type": "module",
+  "description": "Imports supplier catalogue feeds into the CommerceHub catalogue staging area.",
+  "bin": {
+    "catalog-sync": "src/cli.js"
+  },
+  "scripts": {
+    "sync": "node src/cli.js sync"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "mkdirp": "0.5.5",
+    "node-fetch": "2.6.0",
+    "nodemailer": "10.6.10"
+  }
+}

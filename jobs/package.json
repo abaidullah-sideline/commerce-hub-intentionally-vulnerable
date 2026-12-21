@@ -1,0 +1,17 @@
+{
+  "name": "@commerce-hub/jobs",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Background job worker: notification dispatch, payment reconciliation, shipment tracking simulation, stock alerts and report snapshots.",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=../.env src/main.js"
+  },
+  "dependencies": {
+    "@commerce-hub/db": "0.1.0",
+    "@commerce-hub/domain": "0.1.0"
+  }
+}

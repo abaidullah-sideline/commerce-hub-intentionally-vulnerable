@@ -1,0 +1,14 @@
+{
+  "name": "@commerce-hub/contracts",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "HTTP API request/response schemas and a typed client shared by the web app and API.",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "dependencies": {
+    "@commerce-hub/domain": "0.1.0",
+    "zod": "4.6.7"
+  }
+}
